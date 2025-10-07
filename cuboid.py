@@ -1,0 +1,6 @@
+a=input(10)
+b=input(5)
+a=int((lenght))
+b=int((breadth))
+result=(a*b)
+print(result)
